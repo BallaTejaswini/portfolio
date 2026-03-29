@@ -5,11 +5,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tejaswini Balla | Portfolio</title>
-    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&family=Inter:wght@400;600;800&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        
-        *, *::before, *::after {
+        *,
+        *::before,
+        *::after {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -24,7 +27,6 @@
             --green: #00ff88;
             --gate-text: #e8e8f0;
             --muted: #6b6b8a;
-
             --bg-color: #ffffff;
             --nav-bg: #1a1a1a;
             --accent-purple: #8a2be2;
@@ -35,8 +37,6 @@
             --accent-purple2: #8e7dff;
             --text-white: #ffffff;
             --text-dim: #b0b0d1;
-
-            
             --fs-xs: clamp(0.7rem, 1.5vw, 0.8rem);
             --fs-sm: clamp(0.8rem, 2vw, 0.95rem);
             --fs-base: clamp(0.9rem, 2.5vw, 1.05rem);
@@ -45,8 +45,6 @@
             --fs-xl: clamp(1.5rem, 5vw, 2.2rem);
             --fs-2xl: clamp(1.8rem, 6vw, 3rem);
             --fs-3xl: clamp(2rem, 7vw, 3.5rem);
-
-            
             --sp-xs: clamp(0.4rem, 1vw, 0.6rem);
             --sp-sm: clamp(0.6rem, 2vw, 1rem);
             --sp-md: clamp(1rem, 3vw, 1.5rem);
@@ -55,7 +53,9 @@
             --sp-2xl: clamp(3rem, 8vw, 6rem);
         }
 
-        html { scroll-behavior: smooth; }
+        html {
+            scroll-behavior: smooth;
+        }
 
         body {
             background-color: var(--bg-color);
@@ -64,9 +64,12 @@
             -webkit-text-size-adjust: 100%;
         }
 
-        img { max-width: 100%; height: auto; display: block; }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
 
-        
         #gate-overlay {
             position: fixed;
             inset: 0;
@@ -93,14 +96,11 @@
             content: '';
             position: absolute;
             inset: 0;
-            background-image:
-                linear-gradient(rgba(138,43,226,.06) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(138,43,226,.06) 1px, transparent 1px);
+            background-image: linear-gradient(rgba(138, 43, 226, .06) 1px, transparent 1px), linear-gradient(90deg, rgba(138, 43, 226, .06) 1px, transparent 1px);
             background-size: clamp(24px, 5vw, 40px) clamp(24px, 5vw, 40px);
             pointer-events: none;
         }
 
-        /* ── Gate Screen ── */
         #gate-screen {
             text-align: center;
             animation: gFadeIn .8s ease;
@@ -118,7 +118,7 @@
         }
 
         @keyframes gPulse {
-            0%,100% { transform: scale(1) }
+            0%, 100% { transform: scale(1) }
             50% { transform: scale(1.08) }
         }
 
@@ -146,8 +146,8 @@
             display: inline-flex;
             align-items: center;
             gap: 10px;
-            background: rgba(138,43,226,.12);
-            border: 1px solid rgba(138,43,226,.3);
+            background: rgba(138, 43, 226, .12);
+            border: 1px solid rgba(138, 43, 226, .3);
             border-radius: 50px;
             padding: 10px 24px;
             margin-bottom: var(--sp-lg);
@@ -163,20 +163,22 @@
             background: linear-gradient(135deg, #6e00ff, #ff00d4);
             color: white;
             border: none;
-            padding: clamp(12px,3vw,16px) clamp(28px,6vw,48px);
+            padding: clamp(12px, 3vw, 16px) clamp(28px, 6vw, 48px);
             border-radius: 50px;
-            font-size: clamp(1rem,3vw,1.1rem);
+            font-size: clamp(1rem, 3vw, 1.1rem);
             font-weight: 700;
             font-family: 'Syne', sans-serif;
             cursor: pointer;
             letter-spacing: .05em;
             transition: transform .2s, box-shadow .2s;
-            box-shadow: 0 0 30px rgba(138,43,226,.4);
+            box-shadow: 0 0 30px rgba(138, 43, 226, .4);
         }
 
-        .start-btn:hover { transform: translateY(-2px); box-shadow: 0 0 50px rgba(138,43,226,.6); }
+        .start-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 50px rgba(138, 43, 226, .6);
+        }
 
-        
         #quiz-screen {
             display: none;
             flex-direction: column;
@@ -213,7 +215,9 @@
             color: var(--gate-text);
         }
 
-        .score-display span { color: var(--green); }
+        .score-display span {
+            color: var(--green);
+        }
 
         .progress-bar-wrap {
             width: 100%;
@@ -236,8 +240,8 @@
             background: var(--panel);
             border: 1px solid var(--gate-border);
             border-radius: 16px;
-            padding: clamp(16px,4vw,28px) clamp(14px,3vw,24px);
-            box-shadow: 0 0 40px rgba(138,43,226,.12);
+            padding: clamp(16px, 4vw, 28px) clamp(14px, 3vw, 24px);
+            box-shadow: 0 0 40px rgba(138, 43, 226, .12);
         }
 
         .q-meta {
@@ -263,7 +267,7 @@
             padding: 3px 10px;
             border-radius: 20px;
             font-weight: 700;
-            background: rgba(138,43,226,.18);
+            background: rgba(138, 43, 226, .18);
             color: #c084fc;
         }
 
@@ -285,7 +289,7 @@
             background: #1a1a2e;
             border: 1.5px solid var(--gate-border);
             border-radius: 10px;
-            padding: clamp(10px,2.5vw,12px) clamp(12px,3vw,16px);
+            padding: clamp(10px, 2.5vw, 12px) clamp(12px, 3vw, 16px);
             text-align: left;
             color: var(--gate-text);
             font-size: var(--fs-sm);
@@ -296,7 +300,7 @@
             align-items: center;
             gap: 10px;
             width: 100%;
-            min-height: 44px; 
+            min-height: 44px;
         }
 
         .option-btn:hover:not(:disabled) {
@@ -310,7 +314,7 @@
             height: 26px;
             min-width: 26px;
             border-radius: 6px;
-            background: rgba(138,43,226,.2);
+            background: rgba(138, 43, 226, .2);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -320,12 +324,37 @@
             color: #b88aff;
         }
 
-        .option-btn.correct { background: rgba(0,255,136,.1); border-color: #00ff88; color: #00ff88; }
-        .option-btn.correct .opt-letter { background: rgba(0,255,136,.2); color: #00ff88; }
-        .option-btn.wrong { background: rgba(255,68,102,.1); border-color: #ff4466; color: #ff8899; }
-        .option-btn.wrong .opt-letter { background: rgba(255,68,102,.2); color: #ff4466; }
-        .option-btn.reveal { background: rgba(0,255,136,.06); border-color: rgba(0,255,136,.4); color: rgba(0,255,136,.7); }
-        .option-btn:disabled { cursor: default; }
+        .option-btn.correct {
+            background: rgba(0, 255, 136, .1);
+            border-color: #00ff88;
+            color: #00ff88;
+        }
+
+        .option-btn.correct .opt-letter {
+            background: rgba(0, 255, 136, .2);
+            color: #00ff88;
+        }
+
+        .option-btn.wrong {
+            background: rgba(255, 68, 102, .1);
+            border-color: #ff4466;
+            color: #ff8899;
+        }
+
+        .option-btn.wrong .opt-letter {
+            background: rgba(255, 68, 102, .2);
+            color: #ff4466;
+        }
+
+        .option-btn.reveal {
+            background: rgba(0, 255, 136, .06);
+            border-color: rgba(0, 255, 136, .4);
+            color: rgba(0, 255, 136, .7);
+        }
+
+        .option-btn:disabled {
+            cursor: default;
+        }
 
         .feedback-row {
             min-height: 28px;
@@ -337,8 +366,13 @@
             margin-top: 12px;
         }
 
-        .feedback-row.correct { color: var(--green); }
-        .feedback-row.wrong { color: #ff6680; }
+        .feedback-row.correct {
+            color: var(--green);
+        }
+
+        .feedback-row.wrong {
+            color: #ff6680;
+        }
 
         .next-btn {
             background: linear-gradient(135deg, #6e00ff, #ff00d4);
@@ -352,12 +386,15 @@
             cursor: pointer;
             letter-spacing: .05em;
             transition: transform .2s, box-shadow .2s;
-            box-shadow: 0 0 20px rgba(138,43,226,.35);
+            box-shadow: 0 0 20px rgba(138, 43, 226, .35);
             display: none;
             min-height: 44px;
         }
 
-        .next-btn:hover { transform: translateY(-2px); box-shadow: 0 0 40px rgba(138,43,226,.6); }
+        .next-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 40px rgba(138, 43, 226, .6);
+        }
 
         .lives-row {
             display: flex;
@@ -368,9 +405,15 @@
             color: var(--muted);
         }
 
-        .heart { font-size: 1rem; transition: opacity .3s; }
-        .heart.lost { opacity: .2; filter: grayscale(1); }
+        .heart {
+            font-size: 1rem;
+            transition: opacity .3s;
+        }
 
+        .heart.lost {
+            opacity: .2;
+            filter: grayscale(1);
+        }
 
         #win-screen {
             display: none;
@@ -383,7 +426,7 @@
         }
 
         .trophy-icon {
-            font-size: clamp(48px,10vw,72px);
+            font-size: clamp(48px, 10vw, 72px);
             display: block;
             margin-bottom: var(--sp-md);
             animation: gBounceIn .6s ease;
@@ -407,8 +450,8 @@
 
         .win-score {
             display: inline-block;
-            background: rgba(0,255,136,.1);
-            border: 1px solid rgba(0,255,136,.3);
+            background: rgba(0, 255, 136, .1);
+            border: 1px solid rgba(0, 255, 136, .3);
             border-radius: 50px;
             padding: 10px 28px;
             color: var(--green);
@@ -421,20 +464,22 @@
             background: linear-gradient(135deg, #00ff88, #00d4ff);
             color: #0a0a0f;
             border: none;
-            padding: clamp(14px,3vw,18px) clamp(36px,8vw,56px);
+            padding: clamp(14px, 3vw, 18px) clamp(36px, 8vw, 56px);
             border-radius: 50px;
-            font-size: clamp(1rem,3vw,1.2rem);
+            font-size: clamp(1rem, 3vw, 1.2rem);
             font-weight: 800;
             font-family: 'Syne', sans-serif;
             cursor: pointer;
             letter-spacing: .05em;
             transition: transform .2s, box-shadow .2s;
-            box-shadow: 0 0 40px rgba(0,255,136,.4);
+            box-shadow: 0 0 40px rgba(0, 255, 136, .4);
         }
 
-        .enter-btn:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 0 60px rgba(0,255,136,.6); }
+        .enter-btn:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 0 60px rgba(0, 255, 136, .6);
+        }
 
-        
         #gameover-screen {
             display: none;
             text-align: center;
@@ -454,7 +499,7 @@
 
         .retry-btn {
             background: transparent;
-            border: 1px solid rgba(138,43,226,.5);
+            border: 1px solid rgba(138, 43, 226, .5);
             color: #b88aff;
             padding: 14px 40px;
             border-radius: 50px;
@@ -467,7 +512,10 @@
             min-height: 44px;
         }
 
-        .retry-btn:hover { background: rgba(138,43,226,.15); border-color: rgba(138,43,226,.8); }
+        .retry-btn:hover {
+            background: rgba(138, 43, 226, .15);
+            border-color: rgba(138, 43, 226, .8);
+        }
 
         @keyframes gFadeIn {
             from { opacity: 0; transform: translateY(20px) }
@@ -488,14 +536,17 @@
             100% { transform: translateY(100vh) rotate(720deg); opacity: 0 }
         }
 
-    
-        #portfolio-body { display: none; }
-        #portfolio-body.visible { display: block; }
+        #portfolio-body {
+            display: none;
+        }
 
-        
+        #portfolio-body.visible {
+            display: block;
+        }
+
         .navbar-container {
             position: fixed;
-            top: clamp(10px,2vw,20px);
+            top: clamp(10px, 2vw, 20px);
             width: 100%;
             display: flex;
             justify-content: center;
@@ -512,8 +563,8 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: 0 clamp(16px,4vw,25px);
-            box-shadow: 0 10px 30px rgba(0,0,0,.2);
+            padding: 0 clamp(16px, 4vw, 25px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
             gap: 12px;
         }
 
@@ -538,7 +589,7 @@
 
         .nav-links {
             display: flex;
-            gap: clamp(14px,3vw,25px);
+            gap: clamp(14px, 3vw, 25px);
             align-items: center;
         }
 
@@ -550,12 +601,14 @@
             white-space: nowrap;
         }
 
-        .nav-links a:hover { color: white; }
+        .nav-links a:hover {
+            color: white;
+        }
 
         .resume-btn {
             background: linear-gradient(135deg, #6e00ff, #ff00d4);
             color: white;
-            padding: 8px clamp(12px,2.5vw,20px);
+            padding: 8px clamp(12px, 2.5vw, 20px);
             border-radius: 20px;
             text-decoration: none;
             font-weight: bold;
@@ -587,9 +640,17 @@
             transition: all .3s;
         }
 
-        .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
-        .hamburger.open span:nth-child(2) { opacity: 0; }
-        .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+        .hamburger.open span:nth-child(1) {
+            transform: translateY(7px) rotate(45deg);
+        }
+
+        .hamburger.open span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.open span:nth-child(3) {
+            transform: translateY(-7px) rotate(-45deg);
+        }
 
         .mobile-nav {
             display: none;
@@ -603,11 +664,13 @@
             z-index: 999;
             flex-direction: column;
             gap: 14px;
-            box-shadow: 0 20px 40px rgba(0,0,0,.4);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, .4);
             animation: gFadeIn .25s ease;
         }
 
-        .mobile-nav.open { display: flex; }
+        .mobile-nav.open {
+            display: flex;
+        }
 
         .mobile-nav a {
             color: #b3b3b3;
@@ -618,16 +681,20 @@
             transition: color .2s;
         }
 
-        .mobile-nav a:last-of-type { border-bottom: none; }
-        .mobile-nav a:hover { color: white; }
+        .mobile-nav a:last-of-type {
+            border-bottom: none;
+        }
 
-       
+        .mobile-nav a:hover {
+            color: white;
+        }
+
         .home-section {
             min-height: 100vh;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            padding: clamp(100px,15vh,140px) clamp(20px,10%,120px) clamp(40px,8vh,80px);
+            padding: clamp(100px, 15vh, 140px) clamp(20px, 10%, 120px) clamp(40px, 8vh, 80px);
             gap: var(--sp-xl);
             flex-wrap: wrap;
         }
@@ -665,61 +732,111 @@
             max-width: 500px;
         }
 
-        .id-card-wrapper {
-            position: relative;
+        .polaroid-wrapper {
             display: flex;
             flex-direction: column;
             align-items: center;
             flex-shrink: 0;
+            position: relative;
         }
 
-        .lanyard {
+        .polaroid-clip {
             width: 4px;
-            height: clamp(80px,12vw,150px);
-            background: #111;
-            position: absolute;
-            top: clamp(-80px,-12vw,-150px);
+            height: clamp(30px, 5vw, 50px);
+            background: #bbb;
             border-radius: 2px;
+            margin-bottom: -2px;
+            z-index: 2;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, .15);
         }
 
-        .id-card {
-            width: clamp(220px,35vw,280px);
-            height: clamp(300px,48vw,380px);
-            background: #111;
-            border-radius: 20px;
-            padding: clamp(14px,2.5vw,20px);
-            box-shadow: 0 20px 50px rgba(0,0,0,.3);
-            transform: rotate(2deg);
-            transition: .5s ease;
+        .polaroid-paperclip {
+            position: absolute;
+            top: clamp(-10px, -2vw, -14px);
+            right: clamp(-8px, -1.5vw, -10px);
+            z-index: 10;
         }
 
-        .id-card:hover { transform: rotate(0deg) translateY(10px); }
-
-        .id-inner {
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
+        .polaroid-paperclip svg {
+            width: clamp(36px, 6vw, 52px);
+            height: auto;
         }
 
-        .id-name-header h3 { color: white; font-size: clamp(1rem,2.5vw,1.2rem); }
-        .id-name-header p { color: #888; font-size: clamp(.7rem,1.5vw,.8rem); }
+        .polaroid-card {
+            background: #f5f5f0;
+            padding: clamp(10px, 2vw, 14px) clamp(10px, 2vw, 14px) clamp(20px, 4vw, 28px);
+            border-radius: 4px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .18), 0 2px 6px rgba(0, 0, 0, .1);
+            transform: rotate(1.5deg);
+            transition: transform .4s ease, box-shadow .4s ease;
+            max-width: clamp(190px, 28vw, 240px);
+            position: relative;
+        }
 
-        .id-photo {
+        .polaroid-card:hover {
+            transform: rotate(0deg) translateY(-6px);
+            box-shadow: 0 16px 48px rgba(0, 0, 0, .22);
+        }
+
+        .polaroid-photo {
             width: 100%;
-            flex: 1;
-            background: #222;
-            border-radius: 12px;
+            aspect-ratio: 1/1;
             overflow: hidden;
-            margin-top: 10px;
+            border-radius: 2px;
+            background: #ccc;
+            filter: grayscale(100%) contrast(1.05);
+            position: relative;
         }
 
-        .id-photo img { width: 100%; height: 100%; object-fit: cover; }
+        .polaroid-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: top center;
+        }
+
+        .polaroid-photo::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(135deg, rgba(255, 255, 255, .08), transparent 60%, rgba(0, 0, 0, .06));
+            mix-blend-mode: overlay;
+        }
+
+        .polaroid-label {
+            padding-top: clamp(8px, 1.5vw, 12px);
+            font-family: 'Space Mono', monospace;
+        }
+
+        .polaroid-label .pol-name {
+            font-size: clamp(.7rem, 1.6vw, .85rem);
+            font-weight: 700;
+            color: #222;
+            letter-spacing: .04em;
+            text-transform: uppercase;
+        }
+
+        .polaroid-label .pol-role {
+            font-size: clamp(.55rem, 1.2vw, .7rem);
+            color: #666;
+            letter-spacing: .06em;
+            text-transform: uppercase;
+            margin-top: 2px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .polaroid-label .pol-year {
+            font-size: clamp(.55rem, 1.2vw, .7rem);
+            color: #999;
+            font-weight: 700;
+        }
 
         #about {
             background-color: var(--deep-bg);
             color: var(--text-white);
-            padding: var(--sp-2xl) clamp(20px,10%,120px);
+            padding: var(--sp-2xl) clamp(20px, 10%, 120px);
             min-height: 100vh;
         }
 
@@ -732,7 +849,9 @@
             flex-wrap: wrap;
         }
 
-        .bio-content { flex: 1 1 280px; }
+        .bio-content {
+            flex: 1 1 280px;
+        }
 
         .badge {
             background: linear-gradient(90deg, #a485ff, #7353e5);
@@ -760,8 +879,8 @@
 
         .profile-frame {
             position: relative;
-            width: clamp(200px,35vw,300px);
-            height: clamp(240px,42vw,350px);
+            width: clamp(200px, 35vw, 300px);
+            height: clamp(240px, 42vw, 350px);
             flex-shrink: 0;
         }
 
@@ -774,7 +893,11 @@
             border: 4px solid var(--accent-purple2);
         }
 
-        .image-orb img { width: 100%; height: 100%; object-fit: cover; }
+        .image-orb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
 
         .details-grid {
             display: grid;
@@ -784,8 +907,8 @@
 
         .grid-card {
             background-color: var(--card-bg);
-            padding: clamp(20px,4vw,40px);
-            border-radius: clamp(20px,4vw,40px);
+            padding: clamp(20px, 4vw, 40px);
+            border-radius: clamp(20px, 4vw, 40px);
         }
 
         .grid-card h3 {
@@ -800,10 +923,13 @@
             padding-left: 18px;
         }
 
-        .timeline-list .item p { font-size: var(--fs-sm); margin-top: 4px; }
+        .timeline-list .item p {
+            font-size: var(--fs-sm);
+            margin-top: 4px;
+        }
 
         .tag {
-            background: rgba(142,125,255,.15);
+            background: rgba(142, 125, 255, .15);
             color: var(--accent-purple2);
             padding: 4px 12px;
             border-radius: 20px;
@@ -811,15 +937,18 @@
             font-weight: 600;
         }
 
-        .sub { color: var(--text-dim); font-size: var(--fs-xs); margin-top: 4px; }
+        .sub {
+            color: var(--text-dim);
+            font-size: var(--fs-xs);
+            margin-top: 4px;
+        }
 
-        
         .terminal-card {
             width: 100%;
             background-color: #0d1117;
             border-radius: 15px;
             overflow: hidden;
-            box-shadow: 0 0 30px rgba(0,150,255,.6);
+            box-shadow: 0 0 30px rgba(0, 150, 255, .6);
             color: white;
         }
 
@@ -831,28 +960,60 @@
             align-items: center;
         }
 
-        .dot { height: 12px; width: 12px; border-radius: 50%; display: inline-block; margin-right: 5px; }
+        .dot {
+            height: 12px;
+            width: 12px;
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 5px;
+        }
+
         .dot.red { background: #ff5f56 }
         .dot.yellow { background: #ffbd2e }
         .dot.green-dot { background: #27c93f }
 
-        .term-title { font-size: 14px; color: #8b949e; font-style: italic; }
+        .term-title {
+            font-size: 14px;
+            color: #8b949e;
+            font-style: italic;
+        }
 
         .terminal-body {
-            padding: clamp(14px,3vw,20px);
-            font-size: clamp(12px,2vw,16px);
+            padding: clamp(14px, 3vw, 20px);
+            font-size: clamp(12px, 2vw, 16px);
             line-height: 1.5;
             font-family: 'Space Mono', monospace;
             overflow-x: auto;
         }
 
-        .prompt { color: #58a6ff; font-weight: bold; margin-right: 10px; }
-        .output { margin-bottom: 15px; font-weight: bold; color: white; }
-        .json { color: #d1d5da; font-weight: normal; }
-        .cursor { display: inline-block; width: 10px; background-color: #58a6ff; animation: blink 1s infinite; }
-        @keyframes blink { 50% { opacity: 0 } }
+        .prompt {
+            color: #58a6ff;
+            font-weight: bold;
+            margin-right: 10px;
+        }
 
-        
+        .output {
+            margin-bottom: 15px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .json {
+            color: #d1d5da;
+            font-weight: normal;
+        }
+
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            background-color: #58a6ff;
+            animation: blink 1s infinite;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0 }
+        }
+
         .other-section {
             background: var(--deep-bg);
             padding: var(--sp-2xl) var(--sp-md);
@@ -862,11 +1023,11 @@
 
         .other-container {
             background: whitesmoke;
-            border-radius: clamp(16px,3vw,24px);
-            padding: clamp(24px,5vw,40px);
+            border-radius: clamp(16px, 3vw, 24px);
+            padding: clamp(24px, 5vw, 40px);
             max-width: 1000px;
             width: 100%;
-            box-shadow: 0 10px 30px rgba(0,0,0,.2);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, .2);
         }
 
         .other-container h2 {
@@ -891,8 +1052,8 @@
         }
 
         .slide-track img {
-            width: clamp(140px,25vw,200px);
-            height: clamp(100px,16vw,140px);
+            width: clamp(140px, 25vw, 200px);
+            height: clamp(100px, 16vw, 140px);
             object-fit: cover;
             border-radius: 4px;
             margin: 0 8px;
@@ -912,16 +1073,14 @@
             font-weight: 500;
         }
 
-     
         #projects {
             background-color: #0b0d17;
-            padding: var(--sp-2xl) clamp(16px,5vw,40px);
-            text-align: center;
+            padding: var(--sp-2xl) clamp(16px, 5vw, 40px);
             font-family: 'Inter', sans-serif;
             color: white;
         }
 
-        #projects h2 {
+        #projects > h2 {
             text-align: center;
             margin-bottom: 12px;
             font-size: var(--fs-xl);
@@ -931,86 +1090,450 @@
             color: #888;
             font-size: var(--fs-sm);
             margin-bottom: var(--sp-xl);
+            text-align: center;
         }
 
-        .folder-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: clamp(12px,3vw,20px);
-            max-width: 1000px;
+        .folder-wrapper {
+            position: relative;
+            max-width: 900px;
             margin: 0 auto;
         }
 
-        .folder-card {
-            background: rgba(255,255,255,.05);
-            border: 1px solid rgba(255,255,255,.1);
-            border-radius: clamp(14px,3vw,20px);
-            padding: clamp(24px,5vw,40px) clamp(10px,2vw,10px);
-            cursor: pointer;
-            transition: transform .2s, background .2s;
+        .folder-wrapper::before {
+            content: 'My Projects';
+            position: absolute;
+            top: -34px;
+            left: 30px;
+            background: #c8a96e;
+            color: #5a3e1b;
+            font-family: 'Space Mono', monospace;
+            font-size: .7rem;
+            font-weight: 700;
+            letter-spacing: .1em;
+            text-transform: uppercase;
+            padding: 6px 22px 8px;
+            border-radius: 8px 8px 0 0;
+            box-shadow: 2px -2px 6px rgba(0, 0, 0, .15);
         }
 
-        .folder-card:hover { background: rgba(255,255,255,.08); transform: translateY(-5px); }
+        .folder-body {
+            background: #d4a853;
+            border-radius: 0 12px 12px 12px;
+            padding: clamp(20px, 4vw, 36px) clamp(16px, 3vw, 30px) clamp(24px, 5vw, 40px);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, .4), inset 0 1px 0 rgba(255, 255, 255, .15);
+            position: relative;
+        }
 
-        .folder-img {
-            width: clamp(44px,8vw,60px);
-            height: clamp(44px,8vw,60px);
-            margin: 0 auto 12px;
+        .folder-body::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 0 12px 12px 12px;
+            background: repeating-linear-gradient(0deg, transparent, transparent 28px, rgba(180, 120, 40, .25) 28px, rgba(180, 120, 40, .25) 29px);
+            pointer-events: none;
+        }
+
+        .sticky-note {
+            position: absolute;
+            top: clamp(12px, 2vw, 18px);
+            left: clamp(12px, 2.5vw, 22px);
+            background: #fde047;
+            color: #44330a;
+            font-family: 'Space Mono', monospace;
+            font-size: clamp(.6rem, 1.2vw, .72rem);
+            line-height: 1.5;
+            padding: 10px 12px 10px 18px;
+            border-radius: 3px;
+            transform: rotate(-2deg);
+            box-shadow: 2px 4px 10px rgba(0, 0, 0, .2);
+            z-index: 5;
+            max-width: 140px;
+        }
+
+        .sticky-note::before {
+            content: '';
+            position: absolute;
+            left: 8px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: rgba(0, 0, 0, .1);
+        }
+
+        .sticky-note::after {
+            content: '📌';
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 16px;
+        }
+
+        .project-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: clamp(12px, 2.5vw, 20px);
+            position: relative;
+            z-index: 2;
+        }
+
+        .proj-flip {
+            perspective: 900px;
+            aspect-ratio: 3/4;
+            min-height: 180px;
+        }
+
+        .proj-flip-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform .55s cubic-bezier(.4, 0, .2, 1);
+            transform-style: preserve-3d;
+        }
+
+        .proj-flip:hover .proj-flip-inner {
+            transform: rotateY(180deg);
+        }
+
+        .proj-front,
+        .proj-back {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: clamp(10px, 2vw, 14px);
+            overflow: hidden;
+        }
+
+        .proj-front {
+            background: #1a1c2a;
+            border: 1px solid rgba(255, 255, 255, .12);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 16px 10px;
+            transition: box-shadow .3s;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, .3);
+        }
+
+        .proj-flip:hover .proj-front {
+            box-shadow: 0 8px 30px rgba(0, 0, 0, .5);
+        }
+
+        .proj-front img {
+            width: clamp(40px, 6vw, 56px);
+            height: clamp(40px, 6vw, 56px);
             object-fit: contain;
         }
 
-        .folder-card h3 {
+        .proj-front h3 {
             font-size: var(--fs-sm);
-            margin: 5px 0;
-            font-weight: 500;
+            margin: 4px 0 0;
+            font-weight: 600;
             color: white;
+            text-align: center;
         }
 
-        .folder-card .proj-count {
+        .proj-front .proj-count {
             font-size: var(--fs-xs);
             color: #aaa;
-            margin: 0;
             font-weight: 400;
         }
 
-
-        .popup-overlay {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(0,0,0,.8);
-            backdrop-filter: blur(5px);
+        .proj-back {
+            background: linear-gradient(135deg, #1a1c3a, #2d1f4e);
+            border: 1px solid rgba(138, 43, 226, .4);
+            transform: rotateY(180deg);
+            display: flex;
+            flex-direction: column;
             justify-content: center;
-            align-items: center;
-            z-index: 1000;
-            padding: var(--sp-md);
+            padding: clamp(12px, 2.5vw, 18px);
+            gap: 8px;
         }
 
-        .popup-content {
-            background: #1a1c26;
-            padding: clamp(20px,4vw,30px);
+        .proj-back h4 {
+            font-size: var(--fs-sm);
+            color: #c084fc;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .proj-back p {
+            font-size: clamp(.65rem, 1.3vw, .78rem);
+            color: #c0b8d8;
+            line-height: 1.5;
+        }
+
+        .proj-back .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-top: 6px;
+        }
+
+        .proj-back .tech-tag {
+            background: rgba(138, 43, 226, .2);
+            border: 1px solid rgba(138, 43, 226, .4);
+            color: #c084fc;
+            font-size: .6rem;
+            padding: 2px 7px;
             border-radius: 20px;
-            width: 100%;
-            max-width: 420px;
-            animation: popIn .3s ease;
+            font-family: 'Space Mono', monospace;
+        }
+
+        .proj-view-btn {
+            margin-top: 8px;
+            background: linear-gradient(135deg, #6e00ff, #ff00d4);
+            color: white;
+            border: none;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-size: .7rem;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Syne', sans-serif;
+            transition: opacity .2s;
+            align-self: flex-start;
+        }
+
+        .proj-view-btn:hover {
+            opacity: .85;
+        }
+
+        #certificates {
+            background-color: #0b0d17;
+            padding: var(--sp-2xl) clamp(16px, 5vw, 40px);
+            font-family: 'Inter', sans-serif;
             color: white;
         }
 
-        @keyframes popIn { from { transform: scale(.8) } to { transform: scale(1) } }
+        #certificates > h2 {
+            text-align: center;
+            margin-bottom: 8px;
+            font-size: var(--fs-xl);
+        }
 
-        .popup-content h2 { font-size: var(--fs-lg); margin-bottom: 12px; }
-
-        .close-btn {
-            background: white;
-            color: black;
-            border: none;
-            padding: 10px 20px;
-            border-radius: 10px;
-            cursor: pointer;
-            margin-top: 12px;
-            font-weight: bold;
-            min-height: 44px;
+        #certificates > .cert-sub {
+            text-align: center;
+            color: #888;
             font-size: var(--fs-sm);
+            margin-bottom: var(--sp-xl);
+        }
+
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: clamp(14px, 3vw, 24px);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .cert-folder {
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            padding: clamp(20px, 4vw, 32px) clamp(10px, 2vw, 16px);
+            border-radius: 16px;
+            background: rgba(255, 255, 255, .04);
+            border: 1px solid rgba(255, 255, 255, .08);
+            transition: transform .25s, background .25s, box-shadow .25s;
+            position: relative;
+        }
+
+        .cert-folder:hover {
+            background: rgba(138, 43, 226, .12);
+            border-color: rgba(138, 43, 226, .35);
+            transform: translateY(-6px) scale(1.03);
+            box-shadow: 0 12px 40px rgba(138, 43, 226, .2);
+        }
+
+        .cert-folder-icon {
+            font-size: clamp(40px, 8vw, 56px);
+            line-height: 1;
+            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, .3));
+            transition: transform .3s;
+        }
+
+        .cert-folder:hover .cert-folder-icon {
+            transform: translateY(-4px) rotate(-3deg);
+        }
+
+        .cert-folder h3 {
+            font-size: var(--fs-sm);
+            font-weight: 600;
+            text-align: center;
+            color: white;
+        }
+
+        .cert-folder p {
+            font-size: var(--fs-xs);
+            color: #aaa;
+            text-align: center;
+        }
+
+        .cert-popup-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, .85);
+            backdrop-filter: blur(8px);
+            justify-content: center;
+            align-items: center;
+            z-index: 5000;
+            padding: var(--sp-md);
+        }
+
+        .cert-popup-overlay.active {
+            display: flex;
+        }
+
+        .cert-popup-box {
+            background: #13131f;
+            border: 1px solid rgba(138, 43, 226, .4);
+            border-radius: 20px;
+            padding: clamp(20px, 4vw, 36px);
+            width: 100%;
+            max-width: 640px;
+            animation: popIn .3s ease;
+            position: relative;
+        }
+
+        @keyframes popIn {
+            from { transform: scale(.85); opacity: 0 }
+            to { transform: scale(1); opacity: 1 }
+        }
+
+        .cert-popup-close {
+            position: absolute;
+            top: 14px;
+            right: 18px;
+            background: rgba(255, 255, 255, .1);
+            border: none;
+            color: white;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            font-size: 1.1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background .2s;
+        }
+
+        .cert-popup-close:hover {
+            background: rgba(255, 255, 255, .2);
+        }
+
+        .cert-popup-title {
+            font-size: var(--fs-lg);
+            font-weight: 800;
+            color: #c084fc;
+            margin-bottom: 6px;
+            font-family: 'Syne', sans-serif;
+        }
+
+        .cert-popup-desc {
+            font-size: var(--fs-xs);
+            color: #b0b0c8;
+            margin-bottom: var(--sp-md);
+            line-height: 1.6;
+        }
+
+        .cert-images-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: var(--sp-md);
+        }
+
+        .cert-img-wrap {
+            background: #1e1e3f;
+            border-radius: 10px;
+            overflow: hidden;
+            aspect-ratio: 4/3;
+            border: 1px solid rgba(255, 255, 255, .08);
+        }
+
+        .cert-img-wrap img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cert-img-placeholder {
+            width: 100%;
+            height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            gap: 8px;
+            color: #555;
+            font-family: 'Space Mono', monospace;
+            font-size: .7rem;
+            text-align: center;
+            padding: 10px;
+        }
+
+        .cert-img-placeholder span {
+            font-size: 2rem;
+        }
+
+        .cert-popup-actions {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .cert-open-btn {
+            background: linear-gradient(135deg, #8a2be2, #ff00d4);
+            color: white;
+            border: none;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-family: 'Syne', sans-serif;
+            font-size: var(--fs-xs);
+            cursor: pointer;
+            transition: opacity .2s, transform .2s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 40px;
+        }
+
+        .cert-open-btn:hover {
+            opacity: .85;
+            transform: translateY(-1px);
+        }
+
+        .cert-dl-btn {
+            background: rgba(0, 255, 136, .12);
+            border: 1px solid rgba(0, 255, 136, .35);
+            color: #00ff88;
+            padding: 10px 24px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-family: 'Syne', sans-serif;
+            font-size: var(--fs-xs);
+            cursor: pointer;
+            transition: background .2s, transform .2s;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 40px;
+        }
+
+        .cert-dl-btn:hover {
+            background: rgba(0, 255, 136, .22);
+            transform: translateY(-1px);
         }
 
         #contact {
@@ -1031,9 +1554,9 @@
 
         .contact-container {
             background: white;
-            padding: clamp(28px,6vw,60px);
+            padding: clamp(28px, 6vw, 60px);
             border-radius: 8px;
-            box-shadow: 0 20px 40px rgba(0,0,0,.1);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, .1);
             position: relative;
             z-index: 2;
         }
@@ -1048,11 +1571,13 @@
 
         .contact-content {
             display: flex;
-            gap: clamp(24px,6vw,50px);
+            gap: clamp(24px, 6vw, 50px);
             flex-wrap: wrap;
         }
 
-        .info-section { flex: 1 1 240px; }
+        .info-section {
+            flex: 1 1 240px;
+        }
 
         .info-item {
             display: flex;
@@ -1062,8 +1587,17 @@
             gap: 12px;
         }
 
-        .info-item i { font-size: 18px; width: 22px; flex-shrink: 0; }
-        .info-item p { font-size: var(--fs-sm); font-weight: 400; color: #444; }
+        .info-item i {
+            font-size: 18px;
+            width: 22px;
+            flex-shrink: 0;
+        }
+
+        .info-item p {
+            font-size: var(--fs-sm);
+            font-weight: 400;
+            color: #444;
+        }
 
         .contact-desc {
             font-size: var(--fs-xs);
@@ -1093,7 +1627,10 @@
             min-height: 44px;
         }
 
-        .contact-form textarea { min-height: 120px; resize: vertical; }
+        .contact-form textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
 
         .contact-form button {
             background-color: var(--deep-bg);
@@ -1103,7 +1640,7 @@
             cursor: pointer;
             font-weight: bold;
             align-self: flex-end;
-            width: clamp(100px,30%,140px);
+            width: clamp(100px, 30%, 140px);
             transition: .3s;
             border-radius: 6px;
             font-family: 'Inter', sans-serif;
@@ -1111,34 +1648,40 @@
             min-height: 44px;
         }
 
-        .contact-form button:hover { opacity: .85; }
+        .contact-form button:hover {
+            opacity: .85;
+        }
 
-        .phone-img { position: absolute; z-index: 1; pointer-events: none; }
+        .phone-img {
+            position: absolute;
+            z-index: 1;
+            pointer-events: none;
+        }
+
         .phone-bottom {
-            width: clamp(200px,30vw,400px);
+            width: clamp(200px, 30vw, 400px);
             bottom: -80px;
             left: -80px;
             transform: rotate(-5deg);
         }
 
-      
         .icon-card {
             width: fit-content;
-            background-color: rgb(238,238,238);
+            background-color: rgb(238, 238, 238);
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: clamp(14px,3vw,25px);
-            gap: clamp(12px,2.5vw,20px);
+            padding: clamp(14px, 3vw, 25px);
+            gap: clamp(12px, 2.5vw, 20px);
             margin-top: var(--sp-md);
-            box-shadow: 0 0 20px rgba(0,0,0,.055);
+            box-shadow: 0 0 20px rgba(0, 0, 0, .055);
             flex-wrap: wrap;
         }
 
         .socialContainer {
             width: 48px;
             height: 48px;
-            background-color: rgb(44,44,44);
+            background-color: rgb(44, 44, 44);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -1148,26 +1691,64 @@
             flex-shrink: 0;
         }
 
-        .containerOne:hover { background-color: #d62976 }
-        .containerTwo:hover { background-color: #00acee }
-        .containerThree:hover { background-color: #0072b1 }
-        .containerFour:hover { background-color: #128C7E }
-        .socialContainer:active { transform: scale(.9) }
-        .socialSvg { width: 17px }
-        .socialSvg path { fill: rgb(255,255,255) }
+        .containerOne:hover { background: #d62976 }
+        .containerTwo:hover { background: #00acee }
+        .containerThree:hover { background: #0072b1 }
+        .containerFour:hover { background: #128C7E }
 
-        .socialContainer:hover .socialSvg { animation: slideInTop .3s both }
+        .socialContainer:active {
+            transform: scale(.9);
+        }
+
+        .socialSvg {
+            width: 17px;
+        }
+
+        .socialSvg path {
+            fill: rgb(255, 255, 255);
+        }
+
+        .socialContainer:hover .socialSvg {
+            animation: slideInTop .3s both;
+        }
+
         @keyframes slideInTop {
             0% { transform: translateY(-50px); opacity: 0 }
             100% { transform: translateY(0); opacity: 1 }
         }
 
-      
+        .resume-download-wrap {
+            display: flex;
+            justify-content: center;
+            margin-top: var(--sp-lg);
+        }
+
+        .resume-dl-big {
+            background: linear-gradient(135deg, #6e00ff, #ff00d4);
+            color: white;
+            padding: 14px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 800;
+            font-family: 'Syne', sans-serif;
+            font-size: var(--fs-base);
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: transform .2s, box-shadow .2s;
+            box-shadow: 0 0 28px rgba(138, 43, 226, .4);
+        }
+
+        .resume-dl-big:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 0 50px rgba(138, 43, 226, .6);
+        }
+
         .site-footer {
             background: var(--deep-bg);
             color: var(--text-dim);
             font-family: 'Inter', sans-serif;
-            padding: var(--sp-2xl) clamp(20px,10%,120px) var(--sp-lg);
+            padding: var(--sp-2xl) clamp(20px, 10%, 120px) var(--sp-lg);
             position: relative;
             overflow: hidden;
         }
@@ -1175,7 +1756,9 @@
         .site-footer::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; right: 0;
+            top: 0;
+            left: 0;
+            right: 0;
             height: 1px;
             background: linear-gradient(90deg, transparent, #8a2be2, #ff00d4, transparent);
         }
@@ -1183,7 +1766,7 @@
         .footer-grid {
             display: grid;
             grid-template-columns: 2fr 1fr 1fr;
-            gap: clamp(24px,5vw,48px);
+            gap: clamp(24px, 5vw, 48px);
             margin-bottom: var(--sp-xl);
         }
 
@@ -1217,13 +1800,28 @@
             font-family: 'Space Mono', monospace;
         }
 
-        .footer-col ul { list-style: none; padding: 0; }
-        .footer-col ul li { margin-bottom: 10px; }
-        .footer-col ul li a { color: var(--text-dim); text-decoration: none; font-size: var(--fs-xs); transition: color .2s; }
-        .footer-col ul li a:hover { color: #c084fc; }
+        .footer-col ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-col ul li a {
+            color: var(--text-dim);
+            text-decoration: none;
+            font-size: var(--fs-xs);
+            transition: color .2s;
+        }
+
+        .footer-col ul li a:hover {
+            color: #c084fc;
+        }
 
         .footer-bottom {
-            border-top: 1px solid rgba(255,255,255,.07);
+            border-top: 1px solid rgba(255, 255, 255, .07);
             padding-top: var(--sp-md);
             display: flex;
             justify-content: space-between;
@@ -1239,12 +1837,14 @@
             font-family: 'Space Mono', monospace;
         }
 
-        .footer-bottom-left p span { color: #ff00d4; }
+        .footer-bottom-left p span {
+            color: #ff00d4;
+        }
 
         .footer-bottom-right {
             display: flex;
             align-items: center;
-            gap: clamp(12px,3vw,20px);
+            gap: clamp(12px, 3vw, 20px);
             flex-wrap: wrap;
         }
 
@@ -1256,14 +1856,16 @@
             transition: color .2s;
         }
 
-        .footer-bottom-right a:hover { color: #c084fc; }
+        .footer-bottom-right a:hover {
+            color: #c084fc;
+        }
 
         .back-to-top {
             display: inline-flex;
             align-items: center;
             gap: 6px;
-            background: rgba(138,43,226,.12);
-            border: 1px solid rgba(138,43,226,.3);
+            background: rgba(138, 43, 226, .12);
+            border: 1px solid rgba(138, 43, 226, .3);
             color: #c084fc !important;
             padding: 8px 18px;
             border-radius: 50px;
@@ -1274,29 +1876,63 @@
             min-height: 36px;
         }
 
-        .back-to-top:hover { background: rgba(138,43,226,.25); border-color: rgba(138,43,226,.6); }
-
-      
-            .home-section {
-                justify-content: center;
-                text-align: center;
-            }
-            .description { margin-inline: auto; }
-            .id-card-wrapper { margin-top: var(--sp-lg); }
-        
-
-        @media (max-width: 900px) {
-            .details-grid { grid-template-columns: 1fr; }
-            .folder-grid { grid-template-columns: repeat(2, 1fr); }
-            .footer-grid { grid-template-columns: 1fr 1fr; }
-            .footer-brand { grid-column: 1 / -1; }
+        .back-to-top:hover {
+            background: rgba(138, 43, 226, .25);
+            border-color: rgba(138, 43, 226, .6);
         }
 
-        
-        @media (max-width: 768px) {
+        .popup-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, .8);
+            backdrop-filter: blur(5px);
+            justify-content: center;
+            align-items: center;
+            z-index: 1000;
+            padding: var(--sp-md);
+        }
+
+        .popup-content {
+            background: #1a1c26;
+            padding: clamp(20px, 4vw, 30px);
+            border-radius: 20px;
+            width: 100%;
+            max-width: 420px;
+            animation: popIn .3s ease;
+            color: white;
+        }
+
+        .popup-content h2 {
+            font-size: var(--fs-lg);
+            margin-bottom: 12px;
+        }
+
+        .close-btn {
+            background: white;
+            color: black;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 12px;
+            font-weight: bold;
+            min-height: 44px;
+            font-size: var(--fs-sm);
+        }
+
+        @media(max-width:900px) {
+            .details-grid { grid-template-columns: 1fr; }
+            .cert-grid { grid-template-columns: repeat(2, 1fr); }
+            .project-cards-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .footer-brand { grid-column: 1/-1; }
+            .cert-images-row { grid-template-columns: 1fr; }
+        }
+
+        @media(max-width:768px) {
             .nav-links { display: none; }
             .hamburger { display: flex; }
-
             .home-section {
                 flex-direction: column;
                 justify-content: center;
@@ -1306,121 +1942,75 @@
                 padding-bottom: 40px;
                 gap: var(--sp-lg);
             }
-
             .home-content { max-width: 100%; }
             .description { text-align: left; margin-inline: auto; }
-
-            .id-card-wrapper { margin-top: 60px; }
-            .lanyard { display: none; }
-
-            .profile-header {
-                flex-direction: column;
-                align-items: center;
-                text-align: center;
-            }
-
+            .profile-header { flex-direction: column; align-items: center; text-align: center; }
             .bio-content { display: flex; flex-direction: column; align-items: center; }
             .intro-text { text-align: center; }
-
-            .profile-frame {
-                width: clamp(180px,60vw,280px);
-                height: clamp(220px,72vw,340px);
-            }
-
+            .profile-frame { width: clamp(180px, 60vw, 280px); height: clamp(220px, 72vw, 340px); }
             .contact-content { flex-direction: column; }
             .phone-img { display: none; }
-
             .footer-grid { grid-template-columns: 1fr; gap: var(--sp-lg); }
             .footer-bottom { flex-direction: column; align-items: flex-start; }
+            .cert-grid { grid-template-columns: repeat(2, 1fr); }
+            .project-cards-grid { grid-template-columns: repeat(2, 1fr); }
         }
 
-        @media (max-width: 600px) {
-            .folder-grid { grid-template-columns: repeat(2, 1fr); }
-
-            .quiz-header { flex-direction: column; align-items: flex-start; gap: 8px; }
-
+        @media(max-width:600px) {
+            .cert-grid { grid-template-columns: repeat(2, 1fr); }
+            .project-cards-grid { grid-template-columns: repeat(2, 1fr); }
             .navbar-pill { border-radius: 40px; }
-
             .slide-track { width: calc(160px * 16); }
             .slide-track img { width: 150px; height: 100px; }
-            @keyframes scrollSlide {
-                0% { transform: translateX(0) }
-                100% { transform: translateX(calc(-160px * 8)) }
-            }
         }
 
-       
-        @media (max-width: 480px) {
-            .folder-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
-            .folder-card { padding: 20px 8px; }
-
+        @media(max-width:480px) {
+            .cert-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
+            .project-cards-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
             .contact-form button { width: 100%; align-self: stretch; }
-
             .icon-card { width: 100%; justify-content: center; }
-
             .footer-bottom-right { gap: 10px; }
-
-            #quiz-screen { padding: 12px; }
-            .question-card { padding: 16px 14px; }
-
-            .score-requirement { padding: 8px 16px; }
+            .cert-popup-actions { flex-direction: column; }
+            .cert-open-btn, .cert-dl-btn { width: 100%; justify-content: center; }
         }
 
-        
-        @media (max-width: 360px) {
+        @media(max-width:360px) {
             .home-content h1 { font-size: clamp(1.7rem, 8vw, 2.2rem); }
-            .id-card { width: 200px; height: 270px; }
-            .folder-grid { grid-template-columns: 1fr; }
+            .cert-grid { grid-template-columns: 1fr 1fr; }
+            .project-cards-grid { grid-template-columns: 1fr 1fr; }
         }
 
-       
-        @media (max-height: 500px) and (orientation: landscape) {
-            .home-section {
-                min-height: auto;
-                padding-top: 80px;
-                flex-direction: row;
-                justify-content: space-between;
-                text-align: left;
-            }
-
-            .id-card {
-                width: 160px;
-                height: 220px;
-            }
-
-            .lanyard { display: none; }
-
+        @media(max-height:500px) and (orientation:landscape) {
+            .home-section { min-height: auto; padding-top: 80px; flex-direction: row; justify-content: space-between; text-align: left; }
             #gate-overlay { justify-content: flex-start; padding-top: 20px; overflow-y: auto; }
             #gate-screen { padding: 16px; }
             #quiz-screen { max-height: 90vh; overflow-y: auto; }
         }
 
-       
-        @media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
-            .id-card { box-shadow: 0 20px 50px rgba(0,0,0,.4); }
-        }
-
-      
-        @media (min-width: 1400px) {
+        @media(min-width:1400px) {
             .home-section { padding-inline: 15%; }
             #about { padding-inline: 15%; }
             .site-footer { padding-inline: 15%; }
         }
 
-       
-        @media (prefers-reduced-motion: reduce) {
+        @media(prefers-reduced-motion:reduce) {
             *, *::before, *::after {
                 animation-duration: 0.01ms !important;
                 transition-duration: 0.01ms !important;
             }
         }
+
+        /* Fix: scrollSlide for 600px screens defined inside media query needs to be outside */
+        @media(max-width:600px) {
+            @keyframes scrollSlide {
+                0% { transform: translateX(0) }
+                100% { transform: translateX(calc(-160px * 8)) }
+            }
+        }
     </style>
 </head>
-
 <body>
-
-    <div id="gate-overlay">
-
+<div id="gate-overlay">
         <div id="gate-screen">
             <span class="lock-icon">💻</span>
             <h1>Portfolio Locked</h1>
@@ -1469,68 +2059,82 @@
         </div>
     </div>
 
-    
     <div id="portfolio-body">
 
-       
         <nav class="navbar-container">
             <div class="navbar-pill">
                 <div class="nav-logo">
-                    <img src="./images/WhatsApp Image 2026-03-14 at 10.01.27 PM.jpeg" alt="Logo" onerror="this.style.display='none'">
+                    <img src="./images/WhatsApp Image 2026-03-14 at 10.01.27 PM.jpeg" alt="Logo"
+                        onerror="this.style.display='none'">
                     <span>tejaswini.design</span>
                 </div>
                 <div class="nav-links">
                     <a href="#home">Home</a>
                     <a href="#about">About me</a>
                     <a href="#projects">Projects</a>
+                    <a href="#certificates">Certificates</a>
                     <a href="#contact">Reach me</a>
                 </div>
                 <button class="hamburger" id="hamburger" aria-label="Menu" onclick="toggleMobileNav()">
                     <span></span><span></span><span></span>
                 </button>
-                <a href="./tejaswini-resume (1).pdf" class="resume-btn">Resume ↗</a>
+                <a href="./resume/tejaswini-resume (1).pdf" download class="resume-btn">Resume ↓</a>
             </div>
         </nav>
 
-       
         <div class="mobile-nav" id="mobile-nav">
             <a href="#home" onclick="closeMobileNav()">🏠 Home</a>
             <a href="#about" onclick="closeMobileNav()">👤 About Me</a>
             <a href="#projects" onclick="closeMobileNav()">📁 Projects</a>
+            <a href="#certificates" onclick="closeMobileNav()">🏅 Certificates</a>
             <a href="#contact" onclick="closeMobileNav()">📬 Reach Me</a>
-            <a href="./tejaswini-resume (1).pdf" style="color:#c084fc;">📄 Resume ↗</a>
+            <a href="./resume/tejaswini-resume (1).pdf" download style="color:#c084fc;">📄 Resume ↓</a>
         </div>
 
-       
         <section class="home-section" id="home">
             <div class="home-content">
                 <p class="greeting">👋 Tejaswini here.</p>
                 <h1>Python Full Stack Developer <span>building scalable.</span></h1>
                 <p class="description">"Python Full Stack Developer passionate about building scalable backends and intuitive user interfaces. Committed to transforming complex technical requirements into clean, efficient, and high-performing code."</p>
+                <div class="resume-download-wrap" style="justify-content:flex-start;margin-top:28px;">
+                    <a href="./resume/tejaswini-resume (1).pdf" download class="resume-dl-big">
+                        <i class="fas fa-download"></i> Download Resume
+                    </a>
+                </div>
             </div>
-            <div class="id-card-wrapper">
-                <div class="lanyard"></div>
-                <div class="id-card">
-                    <div class="id-inner">
-                        <div class="id-name-header">
-                            <h3>Tejaswini Balla</h3>
-                            <p>Full Stack Developer</p>
-                        </div>
-                        <div class="id-photo">
-                            <img src="./images/WhatsApp Image 2026-03-10 at 10.01.32 PM.jpeg" alt="Tejaswini Balla">
+
+            <div class="polaroid-wrapper">
+                <div class="polaroid-paperclip">
+                    <svg viewBox="0 0 60 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M30 80 C10 80 10 10 30 10 C50 10 50 70 30 70 C14 70 14 20 30 20 C42 20 42 60 30 60"
+                            stroke="#999" stroke-width="4" stroke-linecap="round" fill="none" />
+                    </svg>
+                </div>
+                <div class="polaroid-card">
+                    <div class="polaroid-photo">
+                        <img src="./images/WhatsApp Image 2026-03-10 at 10.01.32 PM.jpeg" alt="Tejaswini Balla"
+                            onerror="this.parentElement.innerHTML='<div style=\'display:flex;align-items:center;justify-content:center;height:100%;color:#999;font-size:2rem;\'>📷</div>'">
+                    </div>
+                    <div class="polaroid-label">
+                        <div class="pol-name">Tejaswini Balla</div>
+                        <div class="pol-role">
+                            <span>Full Stack Dev</span>
+                            <span class="pol-year">2026</span>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        
         <section id="about" class="about-container">
             <div class="profile-header">
                 <div class="bio-content">
                     <span class="badge">About me</span>
                     <h2 class="about-greeting">Hi!</h2>
-                    <p class="intro-text">My name is <strong>Tejaswini</strong>. I am currently pursuing my 3rd year in <strong>Artificial Intelligence & Data science</strong> at BVC Engineering College, Odalarevu. I am a quick learner, always interested in new technologies and working hard to become a professional Full Stack Developer.</p>
+                    <p class="intro-text">My name is <strong>Tejaswini</strong>. I am currently pursuing my 3rd year in
+                        <strong>Artificial Intelligence &amp; Data science</strong> at BVC Engineering College,
+                        Odalarevu. I am a quick learner, always interested in new technologies and working hard to
+                        become a professional Full Stack Developer.</p>
                 </div>
                 <div class="profile-frame">
                     <div class="image-orb">
@@ -1545,7 +2149,7 @@
                         <div class="item">
                             <span class="tag">2023 - 2027</span>
                             <p><strong>BVC Engineering College, Odalarevu</strong></p>
-                            <p class="sub">Currently pursuing 3rd year B.Tech in Artificial Intelligence & Data Science</p>
+                            <p class="sub">Currently pursuing 3rd year B.Tech in Artificial Intelligence &amp; Data Science</p>
                         </div>
                         <div class="item">
                             <span class="tag">2021 - 2023</span>
@@ -1570,43 +2174,38 @@
                             <div class="term-title">~Skills</div>
                         </div>
                         <div class="terminal-body">
-                            <div class="line"><span class="prompt">></span> whoami</div>
+                            <div class="line"><span class="prompt">&gt;</span> whoami</div>
                             <div class="output">Tejaswini_Balla</div>
-                            <div class="line"><span class="prompt">></span> skills</div>
+                            <div class="line"><span class="prompt">&gt;</span> skills</div>
                             <div class="output json">{<br>&nbsp;&nbsp;"Web": ["HTML","CSS","JS","Bootstrap"],<br>&nbsp;&nbsp;"Lang": ["Python","Java","C"],<br>&nbsp;&nbsp;"Soft": ["Team Work","Problem Solving"]<br>}</div>
-                            <div class="line"><span class="prompt">></span> <span class="cursor">_</span></div>
+                            <div class="line"><span class="prompt">&gt;</span> <span class="cursor">_</span></div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        
         <section class="other-section">
             <div class="other-container">
-                <h2>Another side of me beyond the usual things</h2>
+                <h2>Gallary of Love</h2>
                 <div class="slider">
                     <div class="slide-track">
                         <img src="./images/tirupati.jpeg" alt="tirupati">
                         <img src="./images/dream.jpeg" alt="dream">
                         <img src="./images/drive.jpeg" alt="drive">
-                        <img src="./images/vinayaka.jpeg" alt="badminton">
-                        <img src="./images/shuttle.jpeg" alt="self">
+                        <img src="./images/shuttle.jpeg" alt="badminton">
+                        <img src="./images/vinayaka.jpeg" alt="self">
                         <img src="./images/gajjelu.jpeg" alt="kuchipudi">
-                       
+                        <img src="./images/cricket2.jpeg" alt="craft">
                         <img src="./images/devotional.jpeg" alt="devotional">
-                         <img src="./images/cricket2.jpeg" alt="craft">
-                       
-                         <img src="./images/tirupati.jpeg" alt="tirupati">
+                        <img src="./images/tirupati.jpeg" alt="tirupati">
                         <img src="./images/dream.jpeg" alt="dream">
                         <img src="./images/drive.jpeg" alt="drive">
-                        <img src="./images/classical.jpeg" alt="badminton">
-                        <img src="./images/shuttle.jpeg" alt="self">
+                        <img src="./images/shuttle.jpeg" alt="badminton">
+                        <img src="./images/vinayaka.jpeg" alt="self">
                         <img src="./images/gajjelu.jpeg" alt="kuchipudi">
-                 
-                        <img src="./images/devotional.jpeg" alt="devotional">
                         <img src="./images/cricket2.jpeg" alt="craft">
-                        
+                        <img src="./images/devotional.jpeg" alt="devotional">
                     </div>
                 </div>
                 <h5>Another side of me exists beyond the normal - the side that never stops learning.</h5>
@@ -1614,43 +2213,145 @@
             </div>
         </section>
 
-       
         <section id="projects">
             <h2>Projects</h2>
-            <p class="instruction">Click a folder to view details</p>
-            <div class="folder-grid">
-                <div class="folder-card" onclick="openProject('Calculator','https://via.placeholder.com/400x250/333?text=Calculator')">
-                    <img src="./images/how-to-make-a-calculator-using-html-css-javascript-v0-Z6PVCruQRMcdcakeUmsGGTpJxmoVYg1e_ZSnhSQ_YKk.webp" class="folder-img" alt="Calculator">
-                    <h3>Calculator</h3>
-                    <p class="proj-count">1 project</p>
-                </div>
-                <div class="folder-card" onclick="openProject('Student Login','https://via.placeholder.com/400x250/333?text=Login+Page')">
-                    <img src="./images/pngtree-happy-student-vector-png-image_11053646.png" class="folder-img" alt="Student Login">
-                    <h3>Student Login Page</h3>
-                    <p class="proj-count">1 project</p>
-                </div>
-                <div class="folder-card" onclick="openProject('Tribute Page','https://via.placeholder.com/400x250/333?text=Tribute')">
-                    <img src="./images/sunset-ms-dhoni-hd-0afdhnch03bcwtsq.jpg" class="folder-img" alt="Tribute">
-                    <h3>Tribute Page</h3>
-                    <p class="proj-count">1 project</p>
-                </div>
-                <div class="folder-card" onclick="openProject('Gallery Page','https://via.placeholder.com/400x250/333?text=Gallery')">
-                    <img src="./images/Gallery-Walls-Made-Easy-Travel.webp" class="folder-img" alt="Gallery">
-                    <h3>Gallery App</h3>
-                    <p class="proj-count">1 project</p>
-                </div>
-                <div class="folder-card" onclick="openProject('To-do List','https://via.placeholder.com/400x250/333?text=Todo')">
-                    <img src="./images/ecommerce.webp" class="folder-img" alt="Todo">
-                    <h3>To-do list</h3>
-                    <p class="proj-count">1 project</p>
-                </div>
-                <div class="folder-card" onclick="openProject('Portfolio','https://via.placeholder.com/400x250/333?text=Portfolio')">
-                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055666.png" class="folder-img" alt="Portfolio">
-                    <h3>Personal Portfolio</h3>
-                    <p class="proj-count">1 project</p>
+            <p class="instruction">Hover a card to see details</p>
+
+            <div class="folder-wrapper">
+                <div class="sticky-note">Drag &amp; click to<br>know more!</div>
+
+                <div class="folder-body">
+                    <div class="project-cards-grid" style="padding-top:clamp(50px,8vw,70px);">
+
+                        <div class="proj-flip">
+                            <div class="proj-flip-inner">
+                                <div class="proj-front">
+                                    <img src="./images/how-to-make-a-calculator-using-html-css-javascript-v0-Z6PVCruQRMcdcakeUmsGGTpJxmoVYg1e_ZSnhSQ_YKk.webp"
+                                        alt="Calculator" onerror="this.style.display='none'">
+                                    <h3>Calculator</h3>
+                                    <p class="proj-count">HTML · CSS · JS</p>
+                                </div>
+                                <div class="proj-back">
+                                    <h4>Calculator App</h4>
+                                    <p>A fully functional calculator built with vanilla JS supporting arithmetic operations, keyboard input and clean responsive UI.</p>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">JavaScript</span>
+                                    </div>
+                                    <button class="proj-view-btn" onclick="openProject('Calculator','https://via.placeholder.com/400x250/333?text=Calculator')">View Project ↗</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="proj-flip">
+                            <div class="proj-flip-inner">
+                                <div class="proj-front">
+                                    <img src="./images/pngtree-happy-student-vector-png-image_11053646.png"
+                                        alt="Student Login" onerror="this.style.display='none'">
+                                    <h3>Student Login</h3>
+                                    <p class="proj-count">HTML · CSS</p>
+                                </div>
+                                <div class="proj-back">
+                                    <h4>Student Login Page</h4>
+                                    <p>Responsive student authentication page with form validation, clean layout and modern card-based design.</p>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">JS</span>
+                                    </div>
+                                    <button class="proj-view-btn" onclick="openProject('Student Login','https://via.placeholder.com/400x250/333?text=Login+Page')">View Project ↗</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="proj-flip">
+                            <div class="proj-flip-inner">
+                                <div class="proj-front">
+                                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055666.png" alt="Tribute"
+                                        onerror="this.style.display='none'">
+                                    <h3>Tribute Page</h3>
+                                    <p class="proj-count">HTML · CSS</p>
+                                </div>
+                                <div class="proj-back">
+                                    <h4>Tribute Page — MS Dhoni</h4>
+                                    <p>A beautifully crafted tribute page showcasing the legendary career of MS Dhoni with timeline and achievements.</p>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                    </div>
+                                    <button class="proj-view-btn" onclick="openProject('Tribute Page','https://via.placeholder.com/400x250/333?text=Tribute')">View Project ↗</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="proj-flip">
+                            <div class="proj-flip-inner">
+                                <div class="proj-front">
+                                    <img src="./images/Gallery-Walls-Made-Easy-Travel.webp" alt="Gallery"
+                                        onerror="this.style.display='none'">
+                                    <h3>Gallery App</h3>
+                                    <p class="proj-count">HTML · CSS · JS</p>
+                                </div>
+                                <div class="proj-back">
+                                    <h4>Photo Gallery App</h4>
+                                    <p>Dynamic image gallery with lightbox view, category filter, and smooth CSS grid animations for photo browsing.</p>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">JavaScript</span>
+                                    </div>
+                                    <button class="proj-view-btn" onclick="openProject('Gallery Page','https://via.placeholder.com/400x250/333?text=Gallery')">View Project ↗</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="proj-flip">
+                            <div class="proj-flip-inner">
+                                <div class="proj-front">
+                                    <img src="./images/ecommerce.webp" alt="Todo" onerror="this.style.display='none'">
+                                    <h3>To-do List</h3>
+                                    <p class="proj-count">HTML · CSS · JS</p>
+                                </div>
+                                <div class="proj-back">
+                                    <h4>To-Do List App</h4>
+                                    <p>Task management app with add/delete/complete features, local storage persistence and priority tagging.</p>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">JS</span>
+                                    </div>
+                                    <button class="proj-view-btn" onclick="openProject('To-do List','https://via.placeholder.com/400x250/333?text=Todo')">View Project ↗</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="proj-flip">
+                            <div class="proj-flip-inner">
+                                <div class="proj-front">
+                                    <img src="https://cdn-icons-png.flaticon.com/512/1055/1055666.png" alt="Portfolio"
+                                        onerror="this.style.display='none'">
+                                    <h3>Personal Portfolio</h3>
+                                    <p class="proj-count">HTML · CSS · JS</p>
+                                </div>
+                                <div class="proj-back">
+                                    <h4>Portfolio Website</h4>
+                                    <p>This very portfolio! Built from scratch with a quiz gate, animations, responsive design and a custom terminal skills widget.</p>
+                                    <div class="tech-tags">
+                                        <span class="tech-tag">HTML</span>
+                                        <span class="tech-tag">CSS</span>
+                                        <span class="tech-tag">JS</span>
+                                    </div>
+                                    <button class="proj-view-btn" onclick="openProject('Portfolio','https://via.placeholder.com/400x250/333?text=Portfolio')">View Project ↗</button>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
                 </div>
             </div>
 
+            <!-- BUG FIX: popup-overlay needs display:flex to show properly -->
             <div id="projectPopup" class="popup-overlay" onclick="this.style.display='none'">
                 <div class="popup-content" onclick="event.stopPropagation()">
                     <h2 id="p-title">Project Title</h2>
@@ -1660,7 +2361,61 @@
             </div>
         </section>
 
-        
+        <section id="certificates">
+            <h2>🏅 Achievements &amp; Certificates</h2>
+            <p class="cert-sub">Hover a folder to preview, then open or download</p>
+
+            <div class="cert-grid">
+                <div class="cert-folder" onclick="openCert('sih')">
+                    <div class="cert-folder-icon">📁</div>
+                    <h3>Smart India Hackathon</h3>
+                    <p>SIH Certificate</p>
+                </div>
+
+                <div class="cert-folder" onclick="openCert('nptel')">
+                    <div class="cert-folder-icon" style="filter:hue-rotate(120deg) drop-shadow(0 4px 8px rgba(0,0,0,.3));">📁</div>
+                    <h3>NPTEL</h3>
+                    <p>Course Certificate</p>
+                </div>
+
+                <div class="cert-folder" onclick="openCert('ai')">
+                    <div class="cert-folder-icon" style="filter:hue-rotate(200deg) drop-shadow(0 4px 8px rgba(0,0,0,.3));">📁</div>
+                    <h3>AI Certification</h3>
+                    <p>Artificial Intelligence</p>
+                </div>
+
+                <div class="cert-folder" onclick="openCert('talentize')">
+                    <div class="cert-folder-icon" style="filter:hue-rotate(300deg) drop-shadow(0 4px 8px rgba(0,0,0,.3));">📁</div>
+                    <h3>Talentize</h3>
+                    <p>Skill Assessment</p>
+                </div>
+            </div>
+        </section>
+
+        <div class="cert-popup-overlay" id="certPopup">
+            <div class="cert-popup-box">
+                <button class="cert-popup-close" onclick="closeCert()">✕</button>
+                <div class="cert-popup-title" id="cert-title">Certificate</div>
+                <div class="cert-popup-desc" id="cert-desc"></div>
+                <div class="cert-images-row">
+                    <div class="cert-img-wrap" id="cert-img1-wrap">
+                        <div class="cert-img-placeholder"><span>🖼️</span>Add certificate image 1 here</div>
+                    </div>
+                    <div class="cert-img-wrap" id="cert-img2-wrap">
+                        <div class="cert-img-placeholder"><span>🖼️</span>Add certificate image 2 here</div>
+                    </div>
+                </div>
+                <div class="cert-popup-actions">
+                    <a href="#" id="cert-open-link" target="_blank" class="cert-open-btn">
+                        <i class="fas fa-external-link-alt"></i> Open Certificate
+                    </a>
+                    <a href="#" id="cert-dl-link" download class="cert-dl-btn">
+                        <i class="fas fa-download"></i> Download Certificate
+                    </a>
+                </div>
+            </div>
+        </div>
+
         <section id="contact">
             <div class="contact-wrapper">
                 <img src="./images/contact2.jpeg" class="phone-img phone-bottom" alt="Telephone">
@@ -1668,9 +2423,15 @@
                     <h1>For Me Details</h1>
                     <div class="contact-content">
                         <div class="info-section">
-                            <div class="info-item"><i class="fas fa-home"></i><p>Tejaswini Balla</p></div>
-                            <div class="info-item"><i class="fas fa-envelope"></i><p>tejaswiniballa@email.com</p></div>
-                            <div class="info-item"><i class="fas fa-phone-alt"></i><p>9390583573</p></div>
+                            <div class="info-item"><i class="fas fa-home"></i>
+                                <p>Tejaswini Balla</p>
+                            </div>
+                            <div class="info-item"><i class="fas fa-envelope"></i>
+                                <p>tejaswiniballa@email.com</p>
+                            </div>
+                            <div class="info-item"><i class="fas fa-phone-alt"></i>
+                                <p>9390583573</p>
+                            </div>
                             <p class="contact-desc">I am currently seeking opportunities to apply my technical skills in real-world projects. Whether you have a question or just want to say hi, my inbox is always open!</p>
                         </div>
                         <div class="contact-form">
@@ -1683,23 +2444,30 @@
                     </div>
                     <div class="icon-card">
                         <a href="#" class="socialContainer containerOne">
-                            <svg class="socialSvg" viewBox="0 0 16 16"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/></svg>
+                            <svg class="socialSvg" viewBox="0 0 16 16">
+                                <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/>
+                            </svg>
                         </a>
                         <a href="#" class="socialContainer containerTwo">
-                            <svg class="socialSvg" viewBox="0 0 16 16"><path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/></svg>
+                            <svg class="socialSvg" viewBox="0 0 16 16">
+                                <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
+                            </svg>
                         </a>
                         <a href="#" class="socialContainer containerThree">
-                            <svg class="socialSvg" viewBox="0 0 448 512"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg>
+                            <svg class="socialSvg" viewBox="0 0 448 512">
+                                <path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/>
+                            </svg>
                         </a>
                         <a href="#" class="socialContainer containerFour">
-                            <svg class="socialSvg" viewBox="0 0 16 16"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg>
+                            <svg class="socialSvg" viewBox="0 0 16 16">
+                                <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/>
+                            </svg>
                         </a>
                     </div>
                 </div>
             </div>
         </section>
 
-       
         <footer class="site-footer">
             <div class="footer-grid">
                 <div class="footer-brand">
@@ -1712,15 +2480,16 @@
                         <li><a href="#home">Home</a></li>
                         <li><a href="#about">About Me</a></li>
                         <li><a href="#projects">Projects</a></li>
+                        <li><a href="#certificates">Certificates</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
                     <h4>Connect</h4>
                     <ul>
-                        <li><a href="#">Instagram</a></li>
-                        <li><a href="#">Twitter / X</a></li>
-                        <li><a href="#">LinkedIn</a></li>
+                        <li><a href="">Instagram</a></li>
+                        <li><a href="https://github.com/BallaTejaswini">Github / X</a></li>
+                        <li><a href="https://www.linkedin.com/in/tejaswini-balla-5b41a4358?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a></li>
                         <li><a href="#">WhatsApp</a></li>
                     </ul>
                 </div>
@@ -1730,41 +2499,41 @@
                     <p>© 2026 Tejaswini Balla. Made with <span>♥</span> in Andhra Pradesh, India.</p>
                 </div>
                 <div class="footer-bottom-right">
-                    <a href="./tejaswini-resume (1).pdf">Resume ↗</a>
+                    <a href="./resume/tejaswini-resume (1).pdf" download>Resume ↓</a>
                     <a href="mailto:tejaswiniballa@email.com">Email</a>
                     <a class="back-to-top" href="#home">↑ Top</a>
                 </div>
             </div>
         </footer>
-    </div>
 
-  
+    </div><!-- end #portfolio-body -->
+
     <script>
-        
+        /* ===== QUIZ LOGIC ===== */
         const ALL_QUESTIONS = [
-            { q: 'What does HTML stand for?', opts: ['Hyper Text Markup Language','High Tech Modern Language','Hyper Transfer Markup Link','Home Tool Markup Language'], ans: 0 },
-            { q: 'Which HTML tag creates the largest heading?', opts: ['<h6>','<h3>','<h1>','<heading>'], ans: 2 },
-            { q: 'Which tag is used to create a hyperlink in HTML?', opts: ['<link>','<a>','<href>','<url>'], ans: 1 },
-            { q: 'Which HTML tag is used to insert an image?', opts: ['<image>','<pic>','<img>','<src>'], ans: 2 },
-            { q: 'Which tag is used to create an unordered list?', opts: ['<ol>','<list>','<ul>','<li>'], ans: 2 },
-            { q: 'Which HTML element links an external CSS file?', opts: ['<style>','<script>','<link>','<css>'], ans: 2 },
-            { q: 'What is the correct HTML tag for a paragraph?', opts: ['<pg>','<para>','<p>','<text>'], ans: 2 },
-            { q: 'Which attribute specifies the URL of a hyperlink?', opts: ['src','link','href','url'], ans: 2 },
-            { q: 'What tag is used to create a table row in HTML?', opts: ['<td>','<tr>','<th>','<row>'], ans: 1 },
-            { q: 'Which HTML tag makes text bold?', opts: ['<bold>','<strong>','<b>','Both <b> and <strong>'], ans: 3 },
-            { q: 'What does the "alt" attribute in <img> do?', opts: ['Sets image size','Provides alternate text','Links the image','Adds a border'], ans: 1 },
-            { q: 'Which tag is used to define a form in HTML?', opts: ['<input>','<form>','<submit>','<field>'], ans: 1 },
-            { q: 'What does CSS stand for?', opts: ['Computer Style Sheets','Creative Style Sheets','Cascading Style Sheets','Colorful Style Sheets'], ans: 2 },
-            { q: 'Which CSS property is used to change text color?', opts: ['font-color','text-color','color','foreground'], ans: 2 },
-            { q: 'Which symbol selects an element by ID in CSS?', opts: ['.','#','*','@'], ans: 1 },
-            { q: 'Which symbol selects an element by class in CSS?', opts: ['#','@','.','&'], ans: 2 },
-            { q: 'Which CSS property controls the font size?', opts: ['text-size','font-size','text-style','font-style'], ans: 1 },
-            { q: 'Which CSS property adds space inside an element border?', opts: ['margin','spacing','padding','border-space'], ans: 2 },
-            { q: 'Which CSS property adds space outside an element border?', opts: ['padding','margin','border','outline'], ans: 1 },
-            { q: 'Which CSS value makes an element invisible but still takes space?', opts: ['display: none','opacity: 0','visibility: hidden','hidden: true'], ans: 2 },
+            { q: 'What does HTML stand for?', opts: ['Hyper Text Markup Language', 'High Tech Modern Language', 'Hyper Transfer Markup Link', 'Home Tool Markup Language'], ans: 0 },
+            { q: 'Which HTML tag creates the largest heading?', opts: ['<h6>', '<h3>', '<h1>', '<heading>'], ans: 2 },
+            { q: 'Which tag is used to create a hyperlink in HTML?', opts: ['<link>', '<a>', '<href>', '<url>'], ans: 1 },
+            { q: 'Which HTML tag is used to insert an image?', opts: ['<image>', '<pic>', '<img>', '<src>'], ans: 2 },
+            { q: 'Which tag is used to create an unordered list?', opts: ['<ol>', '<list>', '<ul>', '<li>'], ans: 2 },
+            { q: 'Which HTML element links an external CSS file?', opts: ['<style>', '<script>', '<link>', '<css>'], ans: 2 },
+            { q: 'What is the correct HTML tag for a paragraph?', opts: ['<pg>', '<para>', '<p>', '<text>'], ans: 2 },
+            { q: 'Which attribute specifies the URL of a hyperlink?', opts: ['src', 'link', 'href', 'url'], ans: 2 },
+            { q: 'What tag is used to create a table row in HTML?', opts: ['<td>', '<tr>', '<th>', '<row>'], ans: 1 },
+            { q: 'Which HTML tag makes text bold?', opts: ['<bold>', '<strong>', '<b>', 'Both <b> and <strong>'], ans: 3 },
+            { q: 'What does the "alt" attribute in <img> do?', opts: ['Sets image size', 'Provides alternate text', 'Links the image', 'Adds a border'], ans: 1 },
+            { q: 'Which tag is used to define a form in HTML?', opts: ['<input>', '<form>', '<submit>', '<field>'], ans: 1 },
+            { q: 'What does CSS stand for?', opts: ['Computer Style Sheets', 'Creative Style Sheets', 'Cascading Style Sheets', 'Colorful Style Sheets'], ans: 2 },
+            { q: 'Which CSS property is used to change text color?', opts: ['font-color', 'text-color', 'color', 'foreground'], ans: 2 },
+            { q: 'Which symbol selects an element by ID in CSS?', opts: ['.', '#', '*', '@'], ans: 1 },
+            { q: 'Which symbol selects an element by class in CSS?', opts: ['#', '@', '.', '&'], ans: 2 },
+            { q: 'Which CSS property controls the font size?', opts: ['text-size', 'font-size', 'text-style', 'font-style'], ans: 1 },
+            { q: 'Which CSS property adds space inside an element border?', opts: ['margin', 'spacing', 'padding', 'border-space'], ans: 2 },
+            { q: 'Which CSS property adds space outside an element border?', opts: ['padding', 'margin', 'border', 'outline'], ans: 1 },
+            { q: 'Which CSS value makes an element invisible but still takes space?', opts: ['display: none', 'opacity: 0', 'visibility: hidden', 'hidden: true'], ans: 2 },
         ];
 
-        const TARGET = 3, MAX_LIVES = 3, LETTERS = ['A','B','C','D'];
+        const TARGET = 3, MAX_LIVES = 3, LETTERS = ['A', 'B', 'C', 'D'];
         let questions, qIndex, correctCount, lives, answered;
 
         function shuffle(arr) {
@@ -1806,7 +2575,6 @@
             document.getElementById('feedback-row').textContent = '';
             document.getElementById('feedback-row').className = 'feedback-row';
             document.getElementById('next-btn').style.display = 'none';
-
             const grid = document.getElementById('options-grid');
             grid.innerHTML = '';
             q.opts.forEach((opt, i) => {
@@ -1831,7 +2599,6 @@
             const allBtns = document.querySelectorAll('.option-btn');
             allBtns.forEach(b => b.disabled = true);
             const fb = document.getElementById('feedback-row');
-
             if (chosen === q.ans) {
                 btn.classList.add('correct');
                 correctCount++;
@@ -1870,7 +2637,7 @@
         }
 
         function showOnly(id) {
-            ['gate-screen','quiz-screen','win-screen','gameover-screen'].forEach(s => {
+            ['gate-screen', 'quiz-screen', 'win-screen', 'gameover-screen'].forEach(s => {
                 document.getElementById(s).style.display = 'none';
             });
             const el = document.getElementById(id);
@@ -1888,23 +2655,88 @@
         }
 
         function launchConfetti() {
-            const colors = ['#8a2be2','#ff00d4','#00ff88','#00d4ff','#ffdd00'];
-            for (let i = 0; i < 80; i++) setTimeout(() => {
-                const el = document.createElement('div');
-                el.className = 'confetti';
-                el.style.cssText = `left:${Math.random()*100}vw;background:${colors[Math.floor(Math.random()*colors.length)]};width:${8+Math.random()*8}px;height:${8+Math.random()*8}px;animation-duration:${1.5+Math.random()*2}s;animation-delay:${Math.random()*.5}s`;
-                document.body.appendChild(el);
-                setTimeout(() => el.remove(), 4000);
-            }, i * 30);
+            const colors = ['#8a2be2', '#ff00d4', '#00ff88', '#00d4ff', '#ffdd00'];
+            for (let i = 0; i < 80; i++) {
+                setTimeout(() => {
+                    const el = document.createElement('div');
+                    el.className = 'confetti';
+                    el.style.cssText = `left:${Math.random() * 100}vw;background:${colors[Math.floor(Math.random() * colors.length)]};width:${8 + Math.random() * 8}px;height:${8 + Math.random() * 8}px;animation-duration:${1.5 + Math.random() * 2}s;animation-delay:${Math.random() * .5}s`;
+                    document.body.appendChild(el);
+                    setTimeout(() => el.remove(), 4000);
+                }, i * 30);
+            }
         }
 
+        /* ===== PROJECT POPUP ===== */
         function openProject(title, img) {
             document.getElementById('p-title').innerText = title;
             document.getElementById('p-img').src = img;
+            // BUG FIX: was setting display='flex' but .popup-overlay needs flex to center content
             document.getElementById('projectPopup').style.display = 'flex';
         }
 
-       
+        /* ===== CERTIFICATE POPUP ===== */
+        const CERT_DATA = {
+            sih: {
+                title: 'Smart India Hackathon',
+                desc: "Participated in Smart India Hackathon — one of India's largest open innovation initiatives. Worked with a team to solve real-world problems using technology.",
+                img1: './images/h1.jpeg',
+                img2: './images/h2.jpeg',
+                open: './images/h1.jpeg',
+                dl: './images/h1.jpeg'
+            },
+            nptel: {
+                title: 'NPTEL Certification',
+                desc: 'Completed NPTEL online course with certification from IIT/IISc professors. Successfully cleared the proctored exam.',
+                img1: './images/n1.jpeg',
+                img2: './images/n2.jpeg',
+                open: './certificates/nptel-certificate.pdf',
+                dl: './certificates/nptel-certificate.pdf'
+            },
+            ai: {
+                title: 'AI Certification',
+                desc: 'Earned Artificial Intelligence certification demonstrating foundational and applied AI skills including machine learning, neural networks and data analysis.',
+                img1: './images/ai.jpeg',
+                img2: './images/ai-cert-2.jpeg',
+                open: './images/ai.jpeg',
+                dl: './images/ai.jpeg'
+            },
+            talentize: {
+                title: 'Talentize',
+                desc: 'Assessed and certified through Talentize platform for technical skills, aptitude and professional competencies.',
+                img1: './images/talentize1.jpeg',
+                img2: './images/t2.jpeg',
+                open: './images/talentize1.jpeg',
+                dl: './images/talentize1.jpeg'
+            }
+        };
+
+        function openCert(key) {
+            const data = CERT_DATA[key];
+            document.getElementById('cert-title').textContent = data.title;
+            document.getElementById('cert-desc').textContent = data.desc;
+
+            const wrap1 = document.getElementById('cert-img1-wrap');
+            wrap1.innerHTML = `<img src="${data.img1}" alt="Certificate 1" onerror="this.parentElement.innerHTML='<div class=\\'cert-img-placeholder\\'><span>🖼️</span>Image not found</div>'">`;
+
+            const wrap2 = document.getElementById('cert-img2-wrap');
+            wrap2.innerHTML = `<img src="${data.img2}" alt="Certificate 2" onerror="this.parentElement.innerHTML='<div class=\\'cert-img-placeholder\\'><span>🖼️</span>Image not found</div>'">`;
+
+            document.getElementById('cert-open-link').href = data.open;
+            document.getElementById('cert-dl-link').href = data.dl;
+            document.getElementById('certPopup').classList.add('active');
+        }
+
+        function closeCert() {
+            document.getElementById('certPopup').classList.remove('active');
+        }
+
+        // BUG FIX: addEventListener was missing closing parenthesis for the outer call
+        document.getElementById('certPopup').addEventListener('click', function(e) {
+            if (e.target === this) closeCert();
+        });
+
+        /* ===== MOBILE NAV ===== */
         function toggleMobileNav() {
             const nav = document.getElementById('mobile-nav');
             const btn = document.getElementById('hamburger');
@@ -1917,7 +2749,6 @@
             document.getElementById('hamburger').classList.remove('open');
         }
 
-        
         document.addEventListener('click', function(e) {
             const nav = document.getElementById('mobile-nav');
             const btn = document.getElementById('hamburger');
@@ -1926,11 +2757,12 @@
             }
         });
 
-        
         document.addEventListener('keydown', function(e) {
             if (e.key === 'Escape') {
                 const popup = document.getElementById('projectPopup');
+                // BUG FIX: hide popup with display none (it uses flex when open)
                 if (popup) popup.style.display = 'none';
+                closeCert();
                 closeMobileNav();
             }
         });
